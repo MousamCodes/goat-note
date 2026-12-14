@@ -2,7 +2,7 @@ import { clerkMiddleware } from "@clerk/nextjs/server";
 
 // Routes anyone can open without signing in. Everything else requires a session.
 // (The dashboard layout also checks auth server-side, as Clerk recommends.)
-const PUBLIC_ROUTES = [/^\/$/, /^\/sign-in(\/.*)?$/, /^\/sign-up(\/.*)?$/];
+const PUBLIC_ROUTES = [/^\/$/, /^\/sign-in(\/.*)?$/, /^\/sign-up(\/.*)?$/, /^\/opengraph-image$/];
 
 export default clerkMiddleware(async (auth, req) => {
   const { pathname } = req.nextUrl;

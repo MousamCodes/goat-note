@@ -4,12 +4,13 @@ import { Outfit } from "next/font/google";
 import { ClerkProvider } from "@clerk/nextjs";
 
 export const metadata = {
+  metadataBase: new URL("https://goat-note-theta.vercel.app"),
   title: {
     default: "Goat Note",
     template: "%s · Goat Note",
   },
   description:
-    "Goat Note is a fast, minimal notes app. Capture ideas, pin what matters, and find anything instantly.",
+    "Chat with your college PDFs. Upload lecture notes and textbooks, ask questions across them with answers that cite the page, and revise with generated Q&A.",
 };
 
 const outfit = Outfit({
